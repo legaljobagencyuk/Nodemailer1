@@ -17,7 +17,7 @@ app.post('/send-email', (req, res) => {
         service: 'gmail', // or your email service
         auth: {
             user: 'legaljobagenciesuk@gmail.com',
-            pass: 'Hhlbbcnofnsmaspscapc'
+            pass: 'jdeq dofj rhas gfbx',
         }
     });
 
